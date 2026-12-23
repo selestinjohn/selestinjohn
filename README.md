@@ -16,7 +16,7 @@ I'm a technology enthusiast and software developer passionate about building pra
 
 **Frameworks:** Django, Django REST Framework, Flutter, Spring Boot
 
-**Databases:** PostgreSQL, MySQL
+**Databases:** PostgreSQL, MySQL, Redis 
 
 **Tools & Platforms:** Git, GitHub, Docker, Linux, VS Code
 
