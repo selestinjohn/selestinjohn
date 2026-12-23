@@ -25,13 +25,13 @@ I'm a technology enthusiast and software developer passionate about building pra
 ### 📌 Featured Projects
 - **PhishGuard:** Machine learning-based phishing URL detection.
 - **VoicePay:** Voice-based mobile transaction system for visually impaired users.
-- **Oweru Marketplace:** Backend development and REST API engineering.
+- **Machine learning for E-commerce:** Machine learning model that enhance proper prediction within e-commerce platforoms.
 - **Rent Reminder System:** Rental management and payment reminder solution.
 
 ### 📫 How to Reach Me
 
 - **GitHub:** [@selestinjohn](https://github.com/selestinjohn)
-- **LinkedIn:** [My LinkedIn Profile]([linkedin.com/in/selestine-john-07a0b1311](https://www.linkedin.com/in/selestine-john-07a0b1311/))
+- **LinkedIn:** [My LinkedIn Profile]((https://www.linkedin.com/in/selestine-john-07a0b1311/)](https://www.linkedin.com/in/selestine-john-07a0b1311/))
 - **Email:** selestinejohn117@gmail.com 
 
 ---
