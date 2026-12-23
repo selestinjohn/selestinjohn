@@ -22,7 +22,7 @@ I'm a technology enthusiast and software developer passionate about building pra
 
 **Areas of Interest:** Software Development, Machine Learning, Cybersecurity, Networking, Cloud Computing.
 
-### 📌 Featured Projects
+### 📌 Featured Projects.
 - **PhishGuard:** Machine learning-based phishing URL detection.
 - **VoicePay:** Voice-based mobile transaction system for visually impaired users.
 - **Machine learning for E-commerce:** Machine learning model that enhance proper prediction within e-commerce platforoms.
