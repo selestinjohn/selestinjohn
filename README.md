@@ -31,7 +31,7 @@ I'm a technology enthusiast and software developer passionate about building pra
 ### 📫 How to Reach Me
 
 - **GitHub:** [@selestinjohn](https://github.com/selestinjohn)
-- **LinkedIn:** [My LinkedIn Profile](linkedin.com/in/selestine-john-07a0b1311)
+- **LinkedIn:** [My LinkedIn Profile]([linkedin.com/in/selestine-john-07a0b1311](https://www.linkedin.com/in/selestine-john-07a0b1311/))
 - **Email:** selestinejohn117@gmail.com 
 
 ---
