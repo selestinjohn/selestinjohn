@@ -1,6 +1,6 @@
 # Hi, I'm Selestine John Kabelele 👋
 
-### Software Developer | Computer Systems & Networking Graduate
+### Software Developer | Computer Systems & Networks
 
 I'm a technology enthusiast and software developer passionate about building practical solutions to real-world problems. I enjoy working across software development, networking, cybersecurity, and machine learning.
 
